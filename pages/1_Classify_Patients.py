@@ -73,7 +73,7 @@ if st.button("▶️ Run Prediction"):
     match cluster:
         case 1:
             st.markdown("""
-                    Clusters 1 gathers CLL cases which are negative for all features (CD38, CD49d, chromosomal aberrations, TP53 mutations) but have unmutated or borderline-mutated (97-100% of germline identity) IGHV genes. The prognosis is intermediate, with no significant stratification between true IGHV-unmutated cases and borderline-mutated cases.
+                Clusters 1 gathers CLL cases which are negative for all features (CD38, CD49d, chromosomal aberrations, TP53 mutations) but have unmutated or borderline-mutated (97-100% of germline identity) IGHV genes. The prognosis is intermediate, with no significant stratification between true IGHV-unmutated cases and borderline-mutated cases.
                     """)
         case 2:
             st.markdown(
@@ -116,12 +116,19 @@ if st.button("▶️ Run Prediction"):
     df["estimate"]=df["estimate"]*100
     df["conf.low"]=df["conf.low"]*100
     df["conf.high"]=df["conf.high"]*100
-    
+
+    # create formatted risk column
+    df["risk_treatment"] = (
+        df["estimate"].round(1).astype(str) + "% (" +
+        df["conf.low"].round(1).astype(str) + " - " +
+        df["conf.high"].round(1).astype(str) + ")"
+    )
+
+    # keep only required columns and rename
+    df = df[["time", "risk_treatment"]]
     df.columns = [
         "Time (months)",
-        "% Risk of Treatment",
-        "Lower Bound (CI)",
-        "Higher Bound (CI)"
+        "Risk of Treatment (95%)"
     ]
 
     column_config = {
