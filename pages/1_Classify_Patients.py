@@ -16,7 +16,7 @@ st.set_page_config(
 )
 st.logo("data/logo.svg")
 
-st.title("🔬 B-Cell Leukemia Unsupervised Risk Stratification")
+st.title("🔬 Chronic Lymphocytic Leukemia Unsupervised Risk Stratification")
 
 st.markdown("""
             Modify the values of the clinical variables to obtain the patient prediction. 
@@ -26,18 +26,18 @@ st.markdown("""
             
 input_questions = st.toggle("Toggle to change between numeric values or answer yes/no questions.")
 
-if input_questions:
-    st.subheader("Answer Yes/No questions")
+if not input_questions:
+    st.subheader("Input Feature Values")
 
     #input variables
     patient = dict()
-    patient["TP53_above"] = st.toggle("Is the value of TP53 above 36 ?")
-    patient["FISH_Del11_above"] = st.toggle("Is the value of FISH_Del11 above 34 ?")
-    patient["FISH_Tri12_above"] = st.toggle("Is the value of FISH_Tri12 above 20 ?")
-    patient["IGHV_mutation_above"] = st.toggle("Is the value of IGHV_mutation above 9 ?")
-    patient["CD49d_above"] = st.toggle("Is the value of CD49d above 42 ?")
-    patient["CD38_above"] = st.toggle("Is the value of CD38 above 42 ?")
-    patient["IGHV_mutation_above2"] = st.toggle("Is the value of IGHV_mutation above 3 ?")
+    patient["TP53_above"] = st.toggle("TP53: is it above 36?")
+    patient["FISH_Del11_above"] = st.toggle("FISH_Del11: is it above 34?")
+    patient["FISH_Tri12_above"] = st.toggle("FISH_Tri12: is it above 20?")
+    patient["IGHV_mutation_above"] = st.toggle("IGHV_mutation: is it above 9?")
+    patient["CD49d_above"] = st.toggle("CD49d: is it above 42?")
+    patient["CD38_above"] = st.toggle("CD38: is it above 42?")
+    patient["IGHV_mutation_above2"] = st.toggle("IGHV_mutation: is it above 3?")
 
 else:
     st.subheader("Input Numeric Values")
@@ -59,12 +59,12 @@ else:
 
 # 👉 Add button
 if st.button("▶️ Run Prediction"):
-    if input_questions:
+    if not input_questions:
         new_label = predict_bool(patient)
     else:
         new_label = predict(edited_data.astype("float").iloc[0])
     
-    st.success(f"Patient belongs to cluster: {new_label}")
+    st.success(f"Patient belongs to: ** Cluster {new_label} **")
 
     #cluster data
     cluster = int(new_label)

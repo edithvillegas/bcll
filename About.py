@@ -7,12 +7,12 @@ st.set_page_config(
 )
 st.logo("data/logo.svg")
 
-st.title("🔬 B-Cell Leukemia Unsupervised Risk Stratification")
+st.title("🔬 Chronic Lymphocytic Leukemia Unsupervised Risk Stratification")
 
 st.markdown("""
-This website implements the classifier described in [1] for patient \
-            risk stratification in chronic lymphocytic leukemia (CLL), \
-            focusing on Time to First Treatment (TTFT). The model is based \
+This website implements the classifier described in [1] for patient 
+            risk stratification in B-cell chronic lymphocytic leukemia (CLL), 
+            focusing on Time to First Treatment (TTFT). The model is based 
             on the following routinely collected clinical data:
 
 - IGHV gene mutational status, reported as percentage of mutations.

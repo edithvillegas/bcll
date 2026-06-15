@@ -8,7 +8,7 @@ st.set_page_config(
 )
 st.logo("data/logo.svg")
 
-st.title("🔬 B-Cell Leukemia Unsupervised Risk Stratification")
+st.title("🔬 Chronic Lymphocytic Leukemia Unsupervised Risk Stratification")
 
 st.markdown("""
             Here you can upload your patient data as a CSV file to make batch predictions.
