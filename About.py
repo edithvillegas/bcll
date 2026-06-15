@@ -35,8 +35,7 @@ This website implements the classifier described in [1] for patient
 - CD38 expression detected by flow cytometry, reported as percentage of positive cells.
 - CD49d expression detected by flow cytometry, reported as percentage of positive cells.
 - Mutational status of TP53, reported as VAF (Variant Allele Fraction).
-            
-For more information, please refer to the accompanying paper.
+
 """)
 
 st.page_link(
@@ -48,6 +47,20 @@ st.page_link(
     "pages/2_Batch_Input.py",
     label="Go to batch classification.",
     icon="📦"
+)
+
+st.markdown(
+    """
+    ** Advice **:
+    - This tool was specifically designed for early-stage CLL; not applicable for advanced disease stages.
+    - Patients with a low treatment risk may be considered for regular monitoring ("watch and wait" approach).
+    - A greater risk of treatment may suggest a need for strict monitoring.
+    - While CLL biological features may remain stable, it is important to periodically re-evaluate the patient's clinical status.
+    - Evaluation of a CLL patient status should consider other prognostic markers and risk stratification through validated
+      scores such as IPS-E (for asymptomatic CLL) and CLL-IPI according to WHO guidelines.
+    
+    For more information, please refer to the accompanying paper.
+    """
 )
 
 st.subheader("References")
