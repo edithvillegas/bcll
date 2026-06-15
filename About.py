@@ -51,7 +51,7 @@ st.page_link(
 
 st.markdown(
     """
-    ** Advice **:
+    **Advice**:
     - This tool was specifically designed for early-stage CLL; not applicable for advanced disease stages.
     - Patients with a low treatment risk may be considered for regular monitoring ("watch and wait" approach).
     - A greater risk of treatment may suggest a need for strict monitoring.

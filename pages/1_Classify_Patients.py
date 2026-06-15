@@ -22,7 +22,7 @@ st.markdown("""
             Modify the values of the clinical variables to obtain the patient prediction. 
             You can choose to either input the numeric values or reply to a series of yes/no questions.
            
-            ** When to use **: Use in patients diagnosed with early-stage (Rai stages 0-I or Binet stage A) 
+            **When to use**: Use in patients diagnosed with early-stage (Rai stages 0-I or Binet stage A) 
             chronic lymphocytic leukemia (CLL) at diagnosis or first presentation.
             """
             )
@@ -67,7 +67,7 @@ if st.button("▶️ Run Prediction"):
     else:
         new_label = predict(edited_data.astype("float").iloc[0])
     
-    st.success(f"Patient belongs to: ** Cluster {new_label} **")
+    st.success(f"Patient belongs to: **Cluster {new_label}**")
 
     #cluster data
     cluster = int(new_label)
