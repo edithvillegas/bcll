@@ -21,6 +21,9 @@ st.title("🔬 Chronic Lymphocytic Leukemia Unsupervised Risk Stratification")
 st.markdown("""
             Modify the values of the clinical variables to obtain the patient prediction. 
             You can choose to either input the numeric values or reply to a series of yes/no questions.
+           
+            ** When to use **: Use in patients diagnosed with early-stage (Rai stages 0-I or Binet stage A) 
+            chronic lymphocytic leukemia (CLL) at diagnosis or first presentation.
             """
             )
             

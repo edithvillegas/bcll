@@ -7,6 +7,19 @@ st.set_page_config(
 )
 st.logo("data/logo.svg")
 
+st.markdown(
+    """
+    <style>
+    /* Target all page links consistently */
+    div[data-testid="stPageLink"] a {
+        font-size: 18px !important;
+        line-height: 1.4 !important;
+    }
+    </style>
+    """,
+    unsafe_allow_html=True
+)
+
 st.title("🔬 Chronic Lymphocytic Leukemia Unsupervised Risk Stratification")
 
 st.markdown("""
