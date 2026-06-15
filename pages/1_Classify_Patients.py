@@ -129,6 +129,7 @@ if st.button("▶️ Run Prediction"):
 
     # keep only required columns and rename
     df = df[["time", "risk_treatment"]]
+    df["time"] = df["time"].astype("string")
     df.columns = [
         "Time (months)",
         "Risk of Treatment (95%)"
