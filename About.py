@@ -62,7 +62,7 @@ st.markdown(
 )
 
 st.subheader("How is it calculated?")
-st.image("data/decision_tree.png", width=300)
+st.image("data/decision_tree.png", width=500)
 
 st.markdown("""
     For more information, please refer to the accompanying paper.
