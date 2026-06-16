@@ -23,10 +23,10 @@ st.markdown(
 st.title("🔬 Chronic Lymphocytic Leukemia Unsupervised Risk Stratification")
 
 st.markdown("""
-This website implements the classifier described in [1] for patient 
-            risk stratification in B-cell chronic lymphocytic leukemia (CLL), 
-            focusing on Time to First Treatment (TTFT). The model is based 
-            on the following routinely collected clinical data:
+This website implements the classifier described in [[1]](https://doi.org/10.1182/blood-2022-159981) for patient 
+risk stratification in B-cell chronic lymphocytic leukemia (CLL), 
+focusing on Time to First Treatment (TTFT). The model is based 
+on the following routinely collected clinical data:
 
 - IGHV gene mutational status, reported as percentage of mutations.
 - Trisomy of Chromosome 12 (by FISH), reported as percentage of nuclei with abnormal signal.
@@ -49,19 +49,25 @@ st.page_link(
     icon="📦"
 )
 
+st.subheader("Advice")
 st.markdown(
     """
-    **Advice**:
     - This tool was specifically designed for early-stage CLL; not applicable for advanced disease stages.
     - Patients with a low treatment risk may be considered for regular monitoring ("watch and wait" approach).
     - A greater risk of treatment may suggest a need for strict monitoring.
     - While CLL biological features may remain stable, it is important to periodically re-evaluate the patient's clinical status.
     - Evaluation of a CLL patient status should consider other prognostic markers and risk stratification through validated
       scores such as IPS-E (for asymptomatic CLL) and CLL-IPI according to WHO guidelines.
-    
-    For more information, please refer to the accompanying paper.
     """
 )
+
+st.subheader("How is it calculated?")
+st.image("data/decision_tree.png")
+
+st.markdown("""
+    For more information, please refer to the accompanying paper.
+""")
+
 
 st.subheader("References")
 
