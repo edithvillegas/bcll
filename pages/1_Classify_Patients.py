@@ -19,28 +19,28 @@ st.logo("data/logo.svg")
 st.title("🔬 Chronic Lymphocytic Leukemia Unsupervised Risk Stratification")
 
 st.markdown("""
-            Modify the values of the clinical variables to obtain the patient prediction. 
-            You can choose to either input the numeric values or reply to a series of yes/no questions.
-           
             **When to use**: Use in patients diagnosed with early-stage (Rai stages 0-I or Binet stage A) 
             chronic lymphocytic leukemia (CLL) at diagnosis or first presentation.
+
+            Modify the values of the clinical variables to obtain the patient prediction. 
+            You can choose to either input the numeric values or reply to a series of yes/no questions.
             """
             )
             
 input_questions = st.toggle("Toggle to change between numeric values or answer yes/no questions.")
 
 if not input_questions:
-    st.subheader("Input Feature Values")
+    st.subheader("Input Feature Values (No/Yes)")
 
     #input variables
     patient = dict()
     patient["TP53_above"] = st.toggle("TP53: is it above 36?")
     patient["FISH_Del11_above"] = st.toggle("FISH_Del11: is it above 34?")
     patient["FISH_Tri12_above"] = st.toggle("FISH_Tri12: is it above 20?")
-    patient["IGHV_mutation_above"] = st.toggle("IGHV_mutation: is it above 9?")
+    patient["IGHV_mutation_above"] = st.toggle("IGHV_mutation (as divergence from germline): is it above 9?")
     patient["CD49d_above"] = st.toggle("CD49d: is it above 42?")
     patient["CD38_above"] = st.toggle("CD38: is it above 42?")
-    patient["IGHV_mutation_above2"] = st.toggle("IGHV_mutation: is it above 3?")
+    patient["IGHV_mutation_above2"] = st.toggle("IGHV_mutation (as divergence from germline): is it above 3?")
 
 else:
     st.subheader("Input Numeric Values")
@@ -132,7 +132,7 @@ if st.button("▶️ Run Prediction"):
     df["time"] = df["time"].astype("string")
     df.columns = [
         "Time (months)",
-        "Risk of Treatment (95%)"
+        "Risk of Treatment (95% CI)"
     ]
 
     column_config = {
@@ -147,7 +147,7 @@ if st.button("▶️ Run Prediction"):
     )
 
     st.image(
-                f"data/ALLCASES_cluster_cuminc_cluster_{cluster}.png",
+                f"data/ALLCASES_cluster_cuminc_cluster_{cluster}.jpeg",
                 caption=f"",
                 use_container_width=True
             )
