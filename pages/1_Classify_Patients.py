@@ -22,7 +22,7 @@ st.markdown("""
             **When to use**: Use in patients diagnosed with early-stage (Rai stages 0-I or Binet stage A) 
             chronic lymphocytic leukemia (CLL) at diagnosis or first presentation.
 
-            Modify the values of the clinical variables to obtain the patient prediction. 
+            **How to use**: Modify the values of the clinical variables to obtain the patient prediction. 
             You can choose to either input the numeric values or reply to a series of yes/no questions.
             """
             )
@@ -140,15 +140,27 @@ if st.button("▶️ Run Prediction"):
         for col in df.select_dtypes("float").columns
     }
 
-    st.dataframe(
-        df,
-        hide_index=True,
-        column_config=column_config
-    )
+    #show centered
+    left, center, right = st.columns([1, 2, 1])
+
+    with center:
+        st.dataframe(
+            df,
+            hide_index=True,
+            column_config=column_config,
+            # use_container_width=True
+            width=400
+        )
 
     st.image(
                 f"data/ALLCASES_cluster_cuminc_cluster_{cluster}.jpeg",
                 caption=f"",
                 use_container_width=True
             )
+    
+    # p-values for plot
+    st.markdown("P-values calculated with Gray's Test:")
+    pvals = pd.read_csv("data/pvals_table.tsv", sep="\t", index_col=0)
+    selected_pvals = pvals.loc[[f"Cluster {cluster}"]]
+    st.dataframe(selected_pvals)
 
