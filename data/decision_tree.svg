@@ -1,98 +1,95 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 587" width="800" height="587" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 825.4 517" width="825.4" height="517" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" role="img" aria-labelledby="title desc">
 <title id="title">Decision tree assigning CLL patients to seven clusters and three risk groups</title>
 <desc id="desc">Markers are tested in order; the first threshold met assigns the cluster. TP53 aberration at least 36%: Cluster 7, high risk. Otherwise FISH del11 at least 34%: Cluster 6, high risk. Otherwise FISH trisomy 12 at least 20%: Cluster 5, intermediate risk. Otherwise IGHV mutation at least 9%: Cluster 3, low risk. Otherwise CD49d or CD38 at least 42%: Cluster 4, intermediate risk. Otherwise IGHV mutation at least 3%: Cluster 2, low risk; below 3%: Cluster 1, intermediate risk.</desc>
 <rect width="100%" height="100%" fill="#FFFFFF"/>
-<path d="M157 60 V71" fill="none" stroke="#8E949C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M157 71 H111 Q104 71 104 78 V490" fill="none" stroke="#8E949C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M157 71 H256 Q263 71 263 78 V94" fill="none" stroke="#8E949C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="111" y="87" font-size="12.5" fill="#5B6169">yes</text>
-<text x="256" y="87" font-size="12.5" fill="#5B6169" text-anchor="end">no</text>
-<path d="M263 138 V149" fill="none" stroke="#8E949C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M263 149 H217 Q210 149 210 156 V490" fill="none" stroke="#8E949C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M263 149 H362 Q369 149 369 156 V172" fill="none" stroke="#8E949C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="217" y="165" font-size="12.5" fill="#5B6169">yes</text>
-<text x="362" y="165" font-size="12.5" fill="#5B6169" text-anchor="end">no</text>
-<path d="M369 216 V227" fill="none" stroke="#8E949C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M369 227 H323 Q316 227 316 234 V490" fill="none" stroke="#8E949C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M369 227 H468 Q475 227 475 234 V250" fill="none" stroke="#8E949C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="323" y="243" font-size="12.5" fill="#5B6169">yes</text>
-<text x="468" y="243" font-size="12.5" fill="#5B6169" text-anchor="end">no</text>
-<path d="M475 294 V305" fill="none" stroke="#8E949C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M475 305 H429 Q422 305 422 312 V490" fill="none" stroke="#8E949C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M475 305 H574 Q581 305 581 312 V328" fill="none" stroke="#8E949C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="429" y="321" font-size="12.5" fill="#5B6169">yes</text>
-<text x="574" y="321" font-size="12.5" fill="#5B6169" text-anchor="end">no</text>
-<path d="M581 372 V383" fill="none" stroke="#8E949C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M581 383 H535 Q528 383 528 390 V490" fill="none" stroke="#8E949C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M581 383 H680 Q687 383 687 390 V406" fill="none" stroke="#8E949C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="535" y="399" font-size="12.5" fill="#5B6169">yes</text>
-<text x="680" y="399" font-size="12.5" fill="#5B6169" text-anchor="end">no</text>
-<path d="M687 450 V461" fill="none" stroke="#8E949C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M687 461 H641 Q634 461 634 468 V490" fill="none" stroke="#8E949C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M687 461 H733 Q740 461 740 468 V490" fill="none" stroke="#8E949C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="641" y="477" font-size="12.5" fill="#5B6169">yes</text>
-<text x="733" y="477" font-size="12.5" fill="#5B6169" text-anchor="end">no</text>
-<rect x="89" y="16" width="136" height="44" rx="9" fill="#F5F6F8" stroke="#C3C8CF" stroke-width="1.3"/>
-<text x="157" y="35" font-size="14.5" fill="#1F2328" text-anchor="middle"><tspan font-weight="bold" font-style="italic">TP53</tspan><tspan font-size="13.5" fill="#5B6169"> aberration</tspan></text>
-<text x="157" y="53" font-size="14" fill="#1F2328" text-anchor="middle">≥ 36%</text>
-<rect x="195" y="94" width="136" height="44" rx="9" fill="#F5F6F8" stroke="#C3C8CF" stroke-width="1.3"/>
-<text x="263" y="113" font-size="14.5" fill="#1F2328" text-anchor="middle"><tspan font-weight="bold">del(11q)</tspan><tspan font-size="13.5" fill="#5B6169"> FISH</tspan></text>
-<text x="263" y="131" font-size="14" fill="#1F2328" text-anchor="middle">≥ 34%</text>
-<rect x="301" y="172" width="136" height="44" rx="9" fill="#F5F6F8" stroke="#C3C8CF" stroke-width="1.3"/>
-<text x="369" y="191" font-size="14.5" fill="#1F2328" text-anchor="middle"><tspan font-weight="bold">Trisomy 12</tspan><tspan font-size="13.5" fill="#5B6169"> FISH</tspan></text>
-<text x="369" y="209" font-size="14" fill="#1F2328" text-anchor="middle">≥ 20%</text>
-<rect x="407" y="250" width="136" height="44" rx="9" fill="#F5F6F8" stroke="#C3C8CF" stroke-width="1.3"/>
-<text x="475" y="269" font-size="14.5" fill="#1F2328" text-anchor="middle"><tspan font-weight="bold">IGHV</tspan><tspan font-size="13.5" fill="#5B6169"> % mutation</tspan></text>
-<text x="475" y="287" font-size="14" fill="#1F2328" text-anchor="middle">≥ 9%</text>
-<rect x="513" y="328" width="136" height="44" rx="9" fill="#F5F6F8" stroke="#C3C8CF" stroke-width="1.3"/>
-<text x="581" y="347" font-size="14.5" fill="#1F2328" text-anchor="middle"><tspan font-weight="bold">CD49d or CD38</tspan></text>
-<text x="581" y="365" font-size="14" fill="#1F2328" text-anchor="middle">≥ 42%</text>
-<rect x="619" y="406" width="136" height="44" rx="9" fill="#F5F6F8" stroke="#C3C8CF" stroke-width="1.3"/>
-<text x="687" y="425" font-size="14.5" fill="#1F2328" text-anchor="middle"><tspan font-weight="bold">IGHV</tspan><tspan font-size="13.5" fill="#5B6169"> % mutation</tspan></text>
-<text x="687" y="443" font-size="14" fill="#1F2328" text-anchor="middle">≥ 3%</text>
-<rect x="57" y="490" width="94" height="30" rx="15" fill="#F5DEDF" stroke="#B5121B" stroke-width="1.6"/>
-<text x="104" y="510.1" font-size="14.5" fill="#B5121B" text-anchor="middle" font-weight="bold">Cluster 7</text>
-<rect x="163" y="490" width="94" height="30" rx="15" fill="#FBEBDF" stroke="#E46F17" stroke-width="1.6"/>
-<text x="210" y="510.1" font-size="14.5" fill="#AB5311" text-anchor="middle" font-weight="bold">Cluster 6</text>
-<rect x="269" y="490" width="94" height="30" rx="15" fill="#E2E6F0" stroke="#2F4F95" stroke-width="1.6"/>
-<text x="316" y="510.1" font-size="14.5" fill="#2F4F95" text-anchor="middle" font-weight="bold">Cluster 5</text>
-<rect x="375" y="490" width="94" height="30" rx="15" fill="#F5E9F2" stroke="#B9659F" stroke-width="1.6"/>
-<text x="422" y="510.1" font-size="14.5" fill="#985382" text-anchor="middle" font-weight="bold">Cluster 3</text>
-<rect x="481" y="490" width="94" height="30" rx="15" fill="#E6F1E0" stroke="#4C9A23" stroke-width="1.6"/>
-<text x="528" y="510.1" font-size="14.5" fill="#3C7A1C" text-anchor="middle" font-weight="bold">Cluster 4</text>
-<rect x="587" y="490" width="94" height="30" rx="15" fill="#FAF2DB" stroke="#D9A200" stroke-width="1.6"/>
-<text x="634" y="510.1" font-size="14.5" fill="#8D6900" text-anchor="middle" font-weight="bold">Cluster 2</text>
-<rect x="693" y="490" width="94" height="30" rx="15" fill="#E4F1F9" stroke="#3E9BD6" stroke-width="1.6"/>
-<text x="740" y="510.1" font-size="14.5" fill="#2D719C" text-anchor="middle" font-weight="bold">Cluster 1</text>
-<text x="16" y="566" font-size="11.5" fill="#5B6169" font-weight="bold" letter-spacing="0.8">RISK</text>
-<path d="M59 539 L59 543 L255 543 L255 539" fill="none" stroke="#B9BEC5" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
-<rect x="134.1" y="562" width="4" height="6" rx="1" fill="#1F2328"/>
-<rect x="140.1" y="558.5" width="4" height="9.5" rx="1" fill="#1F2328"/>
-<rect x="146.1" y="555" width="4" height="13" rx="1" fill="#1F2328"/>
-<text x="155.1" y="567" font-size="14" fill="#1F2328" font-weight="bold">High</text>
-<path d="M271 539 L271 543 L361 543 L361 539" fill="none" stroke="#B9BEC5" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
-<rect x="268.6" y="562" width="4" height="6" rx="1" fill="#1F2328"/>
-<rect x="274.6" y="558.5" width="4" height="9.5" rx="1" fill="#1F2328"/>
-<rect x="280.6" y="555" width="4" height="13" rx="1" fill="#D3D7DC"/>
-<text x="289.6" y="567" font-size="14" fill="#5B6169">Intermediate</text>
-<path d="M377 539 L377 543 L467 543 L467 539" fill="none" stroke="#B9BEC5" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
-<rect x="400.7" y="562" width="4" height="6" rx="1" fill="#1F2328"/>
-<rect x="406.7" y="558.5" width="4" height="9.5" rx="1" fill="#D3D7DC"/>
-<rect x="412.7" y="555" width="4" height="13" rx="1" fill="#D3D7DC"/>
-<text x="421.7" y="567" font-size="14" fill="#5B6169">Low</text>
-<path d="M483 539 L483 543 L573 543 L573 539" fill="none" stroke="#B9BEC5" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
-<rect x="480.6" y="562" width="4" height="6" rx="1" fill="#1F2328"/>
-<rect x="486.6" y="558.5" width="4" height="9.5" rx="1" fill="#1F2328"/>
-<rect x="492.6" y="555" width="4" height="13" rx="1" fill="#D3D7DC"/>
-<text x="501.6" y="567" font-size="14" fill="#5B6169">Intermediate</text>
-<path d="M589 539 L589 543 L679 543 L679 539" fill="none" stroke="#B9BEC5" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
-<rect x="612.7" y="562" width="4" height="6" rx="1" fill="#1F2328"/>
-<rect x="618.7" y="558.5" width="4" height="9.5" rx="1" fill="#D3D7DC"/>
-<rect x="624.7" y="555" width="4" height="13" rx="1" fill="#D3D7DC"/>
-<text x="633.7" y="567" font-size="14" fill="#5B6169">Low</text>
-<path d="M695 539 L695 543 L785 543 L785 539" fill="none" stroke="#B9BEC5" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
-<rect x="692.6" y="562" width="4" height="6" rx="1" fill="#1F2328"/>
-<rect x="698.6" y="558.5" width="4" height="9.5" rx="1" fill="#1F2328"/>
-<rect x="704.6" y="555" width="4" height="13" rx="1" fill="#D3D7DC"/>
-<text x="713.6" y="567" font-size="14" fill="#5B6169">Intermediate</text>
+<path d="M215.9 56 V67" fill="none" stroke="#8E949C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M215.9 67 H152.9 Q145.9 67 145.9 74 V95" fill="none" stroke="#8E949C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M215.9 67 H278.9 Q285.9 67 285.9 74 V88" fill="none" stroke="#8E949C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="138.9" y="83" font-size="12.5" fill="#5B6169" text-anchor="end">yes</text>
+<text x="292.9" y="83" font-size="12.5" fill="#5B6169">no</text>
+<rect x="150.9" y="12" width="130" height="44" rx="9" fill="#F5F6F8" stroke="#C3C8CF" stroke-width="1.3"/>
+<text x="215.9" y="31" font-size="14.5" fill="#1F2328" text-anchor="middle"><tspan font-weight="bold" font-style="italic">TP53</tspan><tspan font-size="13.5" fill="#5B6169"> aberration</tspan></text>
+<text x="215.9" y="49" font-size="14" fill="#1F2328" text-anchor="middle">≥ 36%</text>
+<rect x="98.9" y="95" width="94" height="30" rx="15" fill="#F5DEDF" stroke="#B5121B" stroke-width="1.6"/>
+<text x="145.9" y="115.1" font-size="14.5" fill="#B5121B" text-anchor="middle" font-weight="bold">Cluster 7</text>
+<rect x="10" y="110" width="4" height="6" rx="1" fill="#1F2328"/>
+<rect x="16" y="106.5" width="4" height="9.5" rx="1" fill="#1F2328"/>
+<rect x="22" y="103" width="4" height="13" rx="1" fill="#1F2328"/>
+<text x="31" y="115" font-size="14" fill="#1F2328" font-weight="bold">High risk</text>
+<path d="M285.9 132 V143" fill="none" stroke="#8E949C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M285.9 143 H222.9 Q215.9 143 215.9 150 V171" fill="none" stroke="#8E949C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M285.9 143 H348.9 Q355.9 143 355.9 150 V164" fill="none" stroke="#8E949C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="208.9" y="159" font-size="12.5" fill="#5B6169" text-anchor="end">yes</text>
+<text x="362.9" y="159" font-size="12.5" fill="#5B6169">no</text>
+<rect x="220.9" y="88" width="130" height="44" rx="9" fill="#F5F6F8" stroke="#C3C8CF" stroke-width="1.3"/>
+<text x="285.9" y="107" font-size="14.5" fill="#1F2328" text-anchor="middle"><tspan font-weight="bold">del(11q)</tspan><tspan font-size="13.5" fill="#5B6169"> FISH</tspan></text>
+<text x="285.9" y="125" font-size="14" fill="#1F2328" text-anchor="middle">≥ 34%</text>
+<rect x="168.9" y="171" width="94" height="30" rx="15" fill="#FBEBDF" stroke="#E46F17" stroke-width="1.6"/>
+<text x="215.9" y="191.1" font-size="14.5" fill="#AB5311" text-anchor="middle" font-weight="bold">Cluster 6</text>
+<rect x="80" y="186" width="4" height="6" rx="1" fill="#1F2328"/>
+<rect x="86" y="182.5" width="4" height="9.5" rx="1" fill="#1F2328"/>
+<rect x="92" y="179" width="4" height="13" rx="1" fill="#1F2328"/>
+<text x="101" y="191" font-size="14" fill="#1F2328" font-weight="bold">High risk</text>
+<path d="M355.9 208 V219" fill="none" stroke="#8E949C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M355.9 219 H292.9 Q285.9 219 285.9 226 V247" fill="none" stroke="#8E949C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M355.9 219 H418.9 Q425.9 219 425.9 226 V240" fill="none" stroke="#8E949C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="278.9" y="235" font-size="12.5" fill="#5B6169" text-anchor="end">yes</text>
+<text x="432.9" y="235" font-size="12.5" fill="#5B6169">no</text>
+<rect x="290.9" y="164" width="130" height="44" rx="9" fill="#F5F6F8" stroke="#C3C8CF" stroke-width="1.3"/>
+<text x="355.9" y="183" font-size="14.5" fill="#1F2328" text-anchor="middle"><tspan font-weight="bold">Trisomy 12</tspan><tspan font-size="13.5" fill="#5B6169"> FISH</tspan></text>
+<text x="355.9" y="201" font-size="14" fill="#1F2328" text-anchor="middle">≥ 20%</text>
+<rect x="238.9" y="247" width="94" height="30" rx="15" fill="#E2E6F0" stroke="#2F4F95" stroke-width="1.6"/>
+<text x="285.9" y="267.1" font-size="14.5" fill="#2F4F95" text-anchor="middle" font-weight="bold">Cluster 5</text>
+<rect x="106.4" y="262" width="4" height="6" rx="1" fill="#1F2328"/>
+<rect x="112.4" y="258.5" width="4" height="9.5" rx="1" fill="#1F2328"/>
+<rect x="118.4" y="255" width="4" height="13" rx="1" fill="#D3D7DC"/>
+<text x="127.4" y="267" font-size="14" fill="#5B6169">Intermediate risk</text>
+<path d="M425.9 284 V295" fill="none" stroke="#8E949C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M425.9 295 H362.9 Q355.9 295 355.9 302 V323" fill="none" stroke="#8E949C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M425.9 295 H488.9 Q495.9 295 495.9 302 V316" fill="none" stroke="#8E949C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="348.9" y="311" font-size="12.5" fill="#5B6169" text-anchor="end">yes</text>
+<text x="502.9" y="311" font-size="12.5" fill="#5B6169">no</text>
+<rect x="360.9" y="240" width="130" height="44" rx="9" fill="#F5F6F8" stroke="#C3C8CF" stroke-width="1.3"/>
+<text x="425.9" y="259" font-size="14.5" fill="#1F2328" text-anchor="middle"><tspan font-weight="bold">IGHV</tspan><tspan font-size="13.5" fill="#5B6169"> % mutation</tspan></text>
+<text x="425.9" y="277" font-size="14" fill="#1F2328" text-anchor="middle">≥ 9%</text>
+<rect x="308.9" y="323" width="94" height="30" rx="15" fill="#F5E9F2" stroke="#B9659F" stroke-width="1.6"/>
+<text x="355.9" y="343.1" font-size="14.5" fill="#985382" text-anchor="middle" font-weight="bold">Cluster 3</text>
+<rect x="228.6" y="338" width="4" height="6" rx="1" fill="#1F2328"/>
+<rect x="234.6" y="334.5" width="4" height="9.5" rx="1" fill="#D3D7DC"/>
+<rect x="240.6" y="331" width="4" height="13" rx="1" fill="#D3D7DC"/>
+<text x="249.6" y="343" font-size="14" fill="#5B6169">Low risk</text>
+<path d="M495.9 360 V371" fill="none" stroke="#8E949C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M495.9 371 H432.9 Q425.9 371 425.9 378 V399" fill="none" stroke="#8E949C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M495.9 371 H558.9 Q565.9 371 565.9 378 V392" fill="none" stroke="#8E949C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="418.9" y="387" font-size="12.5" fill="#5B6169" text-anchor="end">yes</text>
+<text x="572.9" y="387" font-size="12.5" fill="#5B6169">no</text>
+<rect x="430.9" y="316" width="130" height="44" rx="9" fill="#F5F6F8" stroke="#C3C8CF" stroke-width="1.3"/>
+<text x="495.9" y="335" font-size="14.5" fill="#1F2328" text-anchor="middle"><tspan font-weight="bold">CD49d or CD38</tspan></text>
+<text x="495.9" y="353" font-size="14" fill="#1F2328" text-anchor="middle">≥ 42%</text>
+<rect x="378.9" y="399" width="94" height="30" rx="15" fill="#E6F1E0" stroke="#4C9A23" stroke-width="1.6"/>
+<text x="425.9" y="419.1" font-size="14.5" fill="#3C7A1C" text-anchor="middle" font-weight="bold">Cluster 4</text>
+<rect x="246.4" y="414" width="4" height="6" rx="1" fill="#1F2328"/>
+<rect x="252.4" y="410.5" width="4" height="9.5" rx="1" fill="#1F2328"/>
+<rect x="258.4" y="407" width="4" height="13" rx="1" fill="#D3D7DC"/>
+<text x="267.4" y="419" font-size="14" fill="#5B6169">Intermediate risk</text>
+<path d="M565.9 436 V447" fill="none" stroke="#8E949C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M565.9 447 H502.9 Q495.9 447 495.9 454 V475" fill="none" stroke="#8E949C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M565.9 447 H628.9 Q635.9 447 635.9 454 V475" fill="none" stroke="#8E949C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="488.9" y="463" font-size="12.5" fill="#5B6169" text-anchor="end">yes</text>
+<text x="642.9" y="463" font-size="12.5" fill="#5B6169">no</text>
+<rect x="500.9" y="392" width="130" height="44" rx="9" fill="#F5F6F8" stroke="#C3C8CF" stroke-width="1.3"/>
+<text x="565.9" y="411" font-size="14.5" fill="#1F2328" text-anchor="middle"><tspan font-weight="bold">IGHV</tspan><tspan font-size="13.5" fill="#5B6169"> % mutation</tspan></text>
+<text x="565.9" y="429" font-size="14" fill="#1F2328" text-anchor="middle">≥ 3%</text>
+<rect x="448.9" y="475" width="94" height="30" rx="15" fill="#FAF2DB" stroke="#D9A200" stroke-width="1.6"/>
+<text x="495.9" y="495.1" font-size="14.5" fill="#8D6900" text-anchor="middle" font-weight="bold">Cluster 2</text>
+<rect x="368.6" y="490" width="4" height="6" rx="1" fill="#1F2328"/>
+<rect x="374.6" y="486.5" width="4" height="9.5" rx="1" fill="#D3D7DC"/>
+<rect x="380.6" y="483" width="4" height="13" rx="1" fill="#D3D7DC"/>
+<text x="389.6" y="495" font-size="14" fill="#5B6169">Low risk</text>
+<rect x="588.9" y="475" width="94" height="30" rx="15" fill="#E4F1F9" stroke="#3E9BD6" stroke-width="1.6"/>
+<text x="635.9" y="495.1" font-size="14.5" fill="#2D719C" text-anchor="middle" font-weight="bold">Cluster 1</text>
+<rect x="690.9" y="490" width="4" height="6" rx="1" fill="#1F2328"/>
+<rect x="696.9" y="486.5" width="4" height="9.5" rx="1" fill="#1F2328"/>
+<rect x="702.9" y="483" width="4" height="13" rx="1" fill="#D3D7DC"/>
+<text x="711.9" y="495" font-size="14" fill="#5B6169">Intermediate risk</text>
 </svg>
