@@ -169,7 +169,7 @@ if st.button("▶️ Run Prediction"):
         )
 
     st.image(
-                f"data/ALLCASES_cluster_cuminc_cluster_{cluster}.jpeg",
+                f"data/ALLCASES_cluster_cuminc_cluster_{cluster}.png",
                 caption=f"",
                 use_container_width=True
             )

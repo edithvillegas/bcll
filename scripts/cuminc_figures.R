@@ -201,6 +201,15 @@ save_cuminc_figures <- function(curves, out_dir = "data", width = 8, height = 4.
   }
 }
 
+#' Read curves digitized from the original figures
+#' (scripts/digitize_cuminc_figures.py): cluster, time, estimate, conf.low,
+#' conf.high, n.censor.
+curves_from_csv <- function(path) {
+  utils::read.csv(path, check.names = FALSE) |>
+    mutate(cluster = factor(as.character(cluster), levels = names(CLUSTER_COLS))) |>
+    arrange(cluster, time)
+}
+
 #' tidy() a cuminc fit and keep the outcome of interest.
 #'
 #' @param outcome event level to plot. Default: the first event level of the
@@ -222,11 +231,21 @@ curves_from_fit <- function(fit, outcome = NULL) {
     filter(!is.na(estimate))
 }
 
-# ---- Run with: Rscript scripts/cuminc_figures.R  ------------------------------
+# ---- Run ---------------------------------------------------------------------
+#   From the cuminc() fit (preferred):
+#     Rscript scripts/cuminc_figures.R
+#   From curves digitized off the original figures (stand-in until then):
+#     Rscript scripts/cuminc_figures.R data/cuminc_curves_digitized.csv
 if (sys.nframe() == 0L) {
-  # Replace this with however you build the fit behind endpoint_bcll.csv, e.g.
-  #   fit <- cuminc(Surv(ttft_months, status) ~ cluster, data = patients)
-  # where `status` is a factor: censored first, then treatment (then competing events).
-  fit <- readRDS("cuminc_fit.rds")
-  save_cuminc_figures(curves_from_fit(fit), out_dir = "data")
+  args <- commandArgs(trailingOnly = TRUE)
+  if (length(args) && grepl("\\.csv$", args[1])) {
+    curves <- curves_from_csv(args[1])
+  } else {
+    # Replace this with however you build the fit behind endpoint_bcll.csv, e.g.
+    #   fit <- cuminc(Surv(ttft_months, status) ~ cluster, data = patients)
+    # where `status` is a factor: censored first, then treatment (then competing events).
+    fit <- readRDS("cuminc_fit.rds")
+    curves <- curves_from_fit(fit)
+  }
+  save_cuminc_figures(curves, out_dir = "data")
 }
