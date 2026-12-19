@@ -10,6 +10,22 @@ import umap
 
 from src.prediction import predict, predict_bool
 
+
+def format_pval(p):
+    """Format a p-value with 2 decimals.
+
+    Values below 0.01 use scientific notation (also 2 decimals, e.g. 1.75e-04)
+    so they don't show up as a misleading "0.00".
+    """
+    if pd.isna(p) or str(p).strip() == "":
+        return "–"  # cluster compared with itself
+    s = str(p).strip()
+    prefix = ""
+    if s.startswith("<"):  # e.g. "<2.16E-26"
+        prefix, s = "< ", s[1:]
+    value = float(s)
+    return f"{prefix}{value:.2f}" if value >= 0.01 else f"{prefix}{value:.2e}"
+
 st.set_page_config(
     page_title="BCLL",
     page_icon="data/logo.svg",  # Replace with the path to your image
@@ -160,7 +176,7 @@ if st.button("▶️ Run Prediction"):
     
     # p-values for plot
     st.markdown("P-values calculated with Gray's Test:")
-    pvals = pd.read_csv("data/pvals_table.tsv", sep="\t", index_col=0)
+    pvals = pd.read_csv("data/pvals_table.tsv", sep="\t", index_col=0, dtype=str)
     selected_pvals = pvals.loc[[f"Cluster {cluster}"]]
-    st.dataframe(selected_pvals)
+    st.dataframe(selected_pvals.apply(lambda col: col.map(format_pval)))
 
